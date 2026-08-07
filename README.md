@@ -15,3 +15,10 @@ Cracked 1 was an attempt at making a movement shooter that later turned into a s
 
 <img width="480" height="268" alt="gif(2)" src="https://github.com/user-attachments/assets/455cab89-1b3b-41e4-acb7-0cfb54597c24" />
 
+Various other projects:
+
+<img width="480" height="270" alt="gif(4)" src="https://github.com/user-attachments/assets/1ce28196-de2b-4d2d-9b11-5e9e16e41772" />
+
+<img width="272" height="480" alt="gif(5)" src="https://github.com/user-attachments/assets/6038b7cc-b306-475d-8667-809a43a2ecf2" />
+
+<img width="480" height="300" alt="gif(3)" src="https://github.com/user-attachments/assets/0778b252-2da8-4caf-9949-077cf37eee95" />
