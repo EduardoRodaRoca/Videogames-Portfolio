@@ -2,9 +2,14 @@
 Hi!, my name is Eduardo Roda and i'm a Systems Engineering student living in Bolivia, Bolivia Santa Cruz!
 I'm on my last semester of school and i am desperately trying to look for work on the video game engine i love the most, Godot!
 
- For some time now i've worked on various experiments trying to learn the ins and outs of Godot, while also trying to learn more comercial languages and frameworks like Typescript and .Net while i'm on the hunt for game development jobs.
+ For some time now i've worked on various proyects trying to learn the ins and outs of Godot, while also trying to learn more comercial languages and frameworks like Typescript and .Net while i'm on the hunt for game development jobs.
 
 This is idle survivors!
 This project is the one i have put the most thought into, as i realized that to actually ship games i have to start applying systems thinking into Godot to build scalable game concepts!
-It's an AFK vampire survivors clone that i hope i can finish and ship as my first game!
-https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDU5cTZiNGNldmp5dWo5azV4NHpkZTkwZmI4bnNnYnU0OXkyeGdtNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mTWiQTxCkEP1gWfNyR/giphy.gif
+It's an AFK vampire survivors clone that i hope i can finish and ship as my first solo game
+<img width="382" height="480" alt="gif" src="https://github.com/user-attachments/assets/c9bdedb7-4c5d-4185-92c6-fe462197feb4" />
+
+This is Cracked 2!
+Cracked 1 was an attempt at making a movement shooter that later turned into a school fair project which turned it into Cracked 2, a friend of mine coded a python backend anticheat for it and i made the actual game, with multiplayer (with really bad networking) but it works!
+<img width="480" height="268" alt="gif(2)" src="https://github.com/user-attachments/assets/455cab89-1b3b-41e4-acb7-0cfb54597c24" />
+
