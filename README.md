@@ -7,9 +7,11 @@ I'm on my last semester of school and i am desperately trying to look for work o
 This is idle survivors!
 This project is the one i have put the most thought into, as i realized that to actually ship games i have to start applying systems thinking into Godot to build scalable game concepts!
 It's an AFK vampire survivors clone that i hope i can finish and ship as my first solo game
+
 <img width="382" height="480" alt="gif" src="https://github.com/user-attachments/assets/c9bdedb7-4c5d-4185-92c6-fe462197feb4" />
 
 This is Cracked 2!
 Cracked 1 was an attempt at making a movement shooter that later turned into a school fair project which turned it into Cracked 2, a friend of mine coded a python backend anticheat for it and i made the actual game, with multiplayer (with really bad networking) but it works!
+
 <img width="480" height="268" alt="gif(2)" src="https://github.com/user-attachments/assets/455cab89-1b3b-41e4-acb7-0cfb54597c24" />
 
