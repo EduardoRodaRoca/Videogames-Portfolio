@@ -1,4 +1,4 @@
-# Godot-Portfolio
+# VideoGames-Portfolio
 Hi!, my name is Eduardo Roda and i'm a Systems Engineering student living in Bolivia, Bolivia Santa Cruz!
 I'm on my last semester of school and i am looking for an opportunity to begin my career in game development.
 
