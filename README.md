@@ -1,6 +1,8 @@
 # Godot-Portfolio
 Hi!, my name is Eduardo Roda and i'm a Systems Engineering student living in Bolivia, Bolivia Santa Cruz!
-I'm on my last semester of school and i am looking for an opportunity to begin my career in game development with the engine I enjoy working with the most: Godot.
+I'm on my last semester of school and i am looking for an opportunity to begin my career in game development.
+
+The main engine i've worked in is Godot, but i'm also looking to learn Unity and Unreal
 
  For some time now i've worked on various proyects trying to learn the ins and outs of Godot, while also trying to learn more comercial languages and frameworks like Typescript and .Net while i'm on the hunt for game development jobs.
 
