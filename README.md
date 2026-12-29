@@ -14,7 +14,8 @@ I'm looking for remote gameplay programming roles. You can reach me on [LinkedIn
 
 An AFK take on the survivors genre. This is my most carefully planned project: I'm building it around reusable systems so that new content can be added without rewriting the core. My goal is to ship it as my first solo game.
 
-<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/3638a715-312e-4e91-b2fc-9fcb31cc9a84" />
+<img width="480" height="480" alt="idle_survivors" src="https://github.com/user-attachments/assets/7623e097-48ec-44b6-b824-1cd8f15b74ed" />
+
 
 
 ---
